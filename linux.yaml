@@ -1,0 +1,6 @@
+filenames:
+  - /var/log/syslog
+  - /var/log/kern.log
+labels:
+  type: syslog
+source: file

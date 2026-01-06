@@ -1,0 +1,5 @@
+filenames:
+  - /home/shipper/docker/nginx-proxy-manager/data/logs/*.log
+labels:
+  type: nginx-proxy-manager
+source: file

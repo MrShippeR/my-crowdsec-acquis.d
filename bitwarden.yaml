@@ -1,0 +1,5 @@
+filenames:
+  - /home/shipper/docker/bitwarden/data/bitwarden.log
+labels:
+  type: bitwarden
+source: file

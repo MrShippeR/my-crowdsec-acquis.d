@@ -1,0 +1,5 @@
+filenames:
+  - /home/shipper/docker/filebrowser/logs/filebrowser.log
+labels:
+  type: filebrowser
+source: file
